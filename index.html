@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DataRiste – Le tourisme en France en données</title>
+  <link rel="icon" href="images/logo.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Poppins:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#accueil"><img src="images/logo.svg" alt="DataRiste, retour à l'accueil" class="logo-nav"></a>
+    <nav>
+      <a href="#accueil" class="lien-nav actif">Accueil</a>
+      <div class="menu">
+        <button class="lien-nav bouton-menu" aria-expanded="false">Graphiques ▼</button>
+        <ul class="sous-menu">
+          <li><a href="#pays">Pays d’origine des touristes</a></li>
+          <li><a href="#nuitees">Touristes avec nuitée</a></li>
+          <li><a href="#regions">Fréquentation touristique par région</a></li>
+          <li><a href="#sites">Sites touristiques les plus visités</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Accueil -->
+    <section id="accueil" class="accueil">
+      <div>
+        <h1><span>D</span>ata<span>R</span>iste</h1>
+        <p>Des données sur le tourisme<br>en France sur une page !</p>
+        <a href="#transports" class="bouton grand">Découvrir les données ❯</a>
+      </div>
+      <svg class="fleche" viewBox="0 0 480 310" aria-hidden="true">
+        <path pathLength="1" d="M15 292 L112 152 L207 217 L276 126 L343 173 L450 26"/>
+        <path pathLength="1" d="M385 33 L450 24 L459 85"/>
+      </svg>
+    </section>
+
+    <!-- Bannière des transports -->
+    <section id="transports" class="banniere">
+      <div class="chiffres">
+        <p><strong class="compteur">50</strong>millions<br>prennent la<br>route</p>
+        <p><strong class="compteur">22</strong>millions<br>viennent en<br>avion</p>
+        <p><strong class="compteur">6</strong>millions<br>arrivent en<br>bateau</p>
+        <p><strong class="compteur">5</strong>millions<br>utilisent<br>le train</p>
+      </div>
+      <a class="bouton sombre" href="https://www.donnees.statistiques.developpement-durable.gouv.fr/lesessentiels/essentiels/tourisme-mobilite.html" target="_blank" rel="noopener">Source des données ↗</a>
+    </section>
+
+    <!-- Camembert -->
+    <section id="pays" class="section fonce">
+      <h2 class="titre-centre">Pays d’origine des touristes</h2>
+      <div class="colonnes">
+        <div>
+          <p>Des millions de touristes visitent la France chaque année, mais <b>d’où viennent-ils réellement</b> ? Eh bien, le pays en haut de ce classement en 2025 est le <b>Royaume-Uni</b> ! Sur ce graphique vous pourrez observer les autres pays qui visitent <b>le plus</b> la France chaque année.</p>
+          <ul class="legende">
+            <li><i style="background:#dc4c58"></i><span><b>Italie</b>7,5 Millions</span></li>
+            <li><i style="background:#5585db"></i><span><b>Royaume-Uni</b>14,6 Millions</span></li>
+            <li><i style="background:#d25079"></i><span><b>Pays-Bas</b>5 Millions</span></li>
+            <li><i style="background:#60acb1"></i><span><b>Suisse</b>7,5 Millions</span></li>
+            <li><i style="background:#f9ca62"></i><span><b>Espagne</b>7,5 Millions</span></li>
+            <li><i style="background:#f89752"></i><span><b>Allemagne</b>13,7 Millions</span></li>
+            <li><i style="background:#80a764"></i><span><b>Belgique / Lux.</b>13 Millions</span></li>
+          </ul>
+        </div>
+        <div class="centre">
+          <img src="images/camembert.png" class="camembert" alt="Camembert des pays d'origine : Royaume-Uni, Allemagne, Belgique et Luxembourg, Italie, Suisse, Espagne, Pays-Bas">
+          <a class="bouton" href="https://generationvoyage.fr/touristes-visiter-france/" target="_blank" rel="noopener">Source des données ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Immeuble -->
+    <section id="nuitees" class="section gris">
+      <div class="colonnes">
+        <div class="carte-immeuble">
+          <svg class="immeuble" viewBox="-240 -780 540 800" role="img" aria-label="Immeuble dont la hauteur représente le nombre de touristes">
+            <defs><g id="etage"><polygon points="0.8,6.0 -115.6,-59.0 -115.6,-68.0 0.8,-3.0" fill="#b4b4b4" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/><polygon points="0.8,6.0 227.6,-99.0 227.6,-108.0 0.8,-3.0" fill="#dcdcdc" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/><polygon points="0.8,-3.0 227.6,-108.0 111.2,-173.0 -115.6,-68.0" fill="#eeeeee" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/><polygon points="0.0,-9.0 -104.0,-67.0 -104.0,-130.0 0.0,-72.0" fill="#a6a6a6" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/><polygon points="0.0,-9.0 216.0,-109.0 216.0,-172.0 0.0,-72.0" fill="#d0d0d0" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/><polygon points="18.3,-28.3 50.7,-43.3 50.7,-81.3 18.3,-66.3" fill="#e4e4e4" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,-34.5 46.8,-45.5 46.8,-75.5 23.0,-64.5" fill="#8fd0f2" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.5,-39.8 46.8,-45.5 46.8,-75.5 34.5,-69.8" fill="#4a9fd4" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/><polygon points="68.6,-51.6 101.0,-66.6 101.0,-104.6 68.6,-89.6" fill="#e4e4e4" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/><polygon points="73.4,-57.8 97.1,-68.8 97.1,-98.8 73.4,-87.8" fill="#8fd0f2" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/><polygon points="84.8,-63.1 97.1,-68.8 97.1,-98.8 84.8,-93.1" fill="#4a9fd4" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/><polygon points="118.9,-74.9 151.3,-89.9 151.3,-127.9 118.9,-112.9" fill="#e4e4e4" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/><polygon points="123.7,-81.1 147.4,-92.1 147.4,-122.1 123.7,-111.1" fill="#8fd0f2" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/><polygon points="135.1,-86.4 147.4,-92.1 147.4,-122.1 135.1,-116.4" fill="#4a9fd4" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/><polygon points="169.3,-98.2 201.7,-113.2 201.7,-151.2 169.3,-136.2" fill="#e4e4e4" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/><polygon points="174.0,-104.4 197.8,-115.4 197.8,-145.4 174.0,-134.4" fill="#8fd0f2" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/><polygon points="185.5,-109.7 197.8,-115.4 197.8,-145.4 185.5,-139.7" fill="#4a9fd4" stroke="#222" stroke-width="1.3" stroke-linejoin="round"/></g></defs>
+            <use class="etage" href="#etage" y="0"/>
+            <use class="etage" href="#etage" y="-72"/>
+            <use class="etage" href="#etage" y="-144"/>
+            <use class="etage" href="#etage" y="-216"/>
+            <use class="etage" href="#etage" y="-288"/>
+            <use class="etage" href="#etage" y="-360"/>
+            <use class="etage" href="#etage" y="-432"/>
+            <use class="etage" href="#etage" y="-504"/>
+            <g class="toit"><polygon points="1.0,-137.0 -117.6,-203.1 -117.6,-217.1 1.0,-151.0" fill="#b4b4b4" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/><polygon points="1.0,-137.0 229.6,-242.9 229.6,-256.9 1.0,-151.0" fill="#dcdcdc" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/><polygon points="1.0,-151.0 229.6,-256.9 111.0,-323.0 -117.6,-217.1" fill="#ececec" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/><polygon points="0.0,-158.0 216.0,-258.0 112.0,-316.0 -104.0,-216.0" fill="#e8e8e8" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/></g>
+            <g class="etiquette">
+              <text x="-232" y="-228">42M</text>
+              <line x1="-232" y1="-214" x2="-118" y2="-214"/>
+            </g>
+          </svg>
+          <div class="selecteur">
+            <button class="rond" id="annee-avant" aria-label="Année précédente">❮</button>
+            <span id="annee" aria-live="polite">2020</span>
+            <button class="rond" id="annee-apres" aria-label="Année suivante">❯</button>
+          </div>
+        </div>
+        <div>
+          <h2>Touristes<br>avec nuitée</h2>
+          <p>Ce graphique montre l'évolution du nombre de touristes ayant passé <b>au moins une nuit</b> dans le pays de 2016 à 2024. Dans la mesure où l'enquête comprenait également l'objet du voyage, les voyages d'affaires et les autres motifs de voyage non touristiques ont été filtrés. Si la même personne voyage plusieurs fois au cours d'une année, <b>chaque visite compte</b> à nouveau.</p>
+          <a class="bouton" href="https://www.donneesmondiales.com/europe/france/tourisme.php" target="_blank" rel="noopener">Source des données ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carte -->
+    <section id="regions" class="section fonce">
+      <div class="colonnes">
+        <div>
+          <h2>Fréquentation<br>touristique<br>par région</h2>
+          <p>Chaque année, certaines régions françaises comptent des millions de visiteurs. En 2025, la région qui a accueilli le plus de personnes est l’Île-de-France ! Pas étonnant puisqu’on y retrouve la capitale et les sites touristiques les plus visités en France.</p>
+          <div class="info-region" id="info-region" aria-live="polite">Cliquez sur une région pour découvrir les statistiques</div>
+          <a class="bouton" href="https://fr.wikipedia.org/wiki/Tourisme_en_France" target="_blank" rel="noopener">Source des données ↗</a>
+        </div>
+        <!-- Carte : un <path> par région, l'attribut d contient les points du contour -->
+        <svg class="carte-france" viewBox="-214 -3068 612 589" aria-label="Carte des régions de France">
+          <!-- Île-de-France -->
+          <path class="region" tabindex="0" role="button" data-nom="Île-de-France" data-rang="1" data-arrivees="20 255 742"
+            d="M107 -2945L131 -2946L135 -2936L144 -2931L140 -2926L143 -2924L142 -2920L147 -2917L141 -2912L141 -2903L126 -2902L124 -2892L116 -2888L116 -2890L112 -2888L102 -2888L104 -2892L99 -2899L91 -2901L82 -2897L79 -2908L74 -2908L74 -2913L66 -2920L67 -2925L60 -2943L66 -2945L70 -2954L78 -2950L86 -2952L93 -2949L95 -2951L107 -2945Z"><title>Île-de-France</title></path>
+          <!-- Centre-Val de Loire -->
+          <path class="region" tabindex="0" role="button" data-nom="Centre-Val de Loire" data-rang="13" data-arrivees="1 318 756"
+            d="M119 -2851L121 -2846L119 -2839L123 -2836L127 -2821L126 -2810L114 -2803L112 -2805L106 -2800L108 -2793L97 -2791L94 -2785L74 -2787L71 -2783L63 -2786L58 -2781L56 -2784L50 -2782L48 -2790L38 -2796L38 -2802L29 -2818L23 -2820L25 -2818L13 -2816L13 -2823L2 -2830L10 -2856L16 -2854L15 -2858L25 -2861L24 -2863L35 -2876L33 -2884L38 -2889L33 -2892L32 -2899L39 -2904L40 -2911L34 -2920L46 -2927L54 -2926L60 -2936L65 -2931L66 -2920L82 -2904L82 -2897L96 -2900L104 -2894L103 -2888L116 -2890L116 -2888L125 -2888L129 -2878L124 -2874L125 -2867L118 -2866L123 -2854L118 -2853L119 -2851Z"><title>Centre-Val de Loire</title></path>
+          <!-- Bourgogne-Franche-Comté -->
+          <path class="region" tabindex="0" role="button" data-nom="Bourgogne-Franche-Comté" data-rang="10" data-arrivees="2 413 635"
+            d="M150 -2805L143 -2799L142 -2803L132 -2801L125 -2808L127 -2821L123 -2836L119 -2839L121 -2846L118 -2852L123 -2854L118 -2864L125 -2867L124 -2874L129 -2878L125 -2888L121 -2890L126 -2902L140 -2904L144 -2902L150 -2895L148 -2891L152 -2888L154 -2890L161 -2876L170 -2876L174 -2878L177 -2876L188 -2878L189 -2882L198 -2880L199 -2875L202 -2875L206 -2869L203 -2867L205 -2862L212 -2859L214 -2861L217 -2855L221 -2856L223 -2860L235 -2861L235 -2869L240 -2871L245 -2879L246 -2876L253 -2881L255 -2877L263 -2878L268 -2874L273 -2877L291 -2863L289 -2857L294 -2850L288 -2850L284 -2842L292 -2841L277 -2822L266 -2816L267 -2807L252 -2795L254 -2793L251 -2786L242 -2776L236 -2776L233 -2780L226 -2776L215 -2790L204 -2791L197 -2771L192 -2778L191 -2776L182 -2778L177 -2769L164 -2771L161 -2773L165 -2779L165 -2788L154 -2792L150 -2805Z"><title>Bourgogne-Franche-Comté</title></path>
+          <!-- Normandie -->
+          <path class="region" tabindex="0" role="button" data-nom="Normandie" data-rang="8" data-arrivees="2 145 985"
+            d="M-46 -2961L-39 -2964L-4 -2958L14 -2966L3 -2970L8 -2982L24 -2991L46 -2996L59 -3004L69 -2995L74 -2986L70 -2982L72 -2981L71 -2970L74 -2970L71 -2965L74 -2955L71 -2956L66 -2945L60 -2944L62 -2936L57 -2928L52 -2925L46 -2927L34 -2920L40 -2911L40 -2907L32 -2899L34 -2893L32 -2891L27 -2896L22 -2895L17 -2899L12 -2909L-2 -2903L-2 -2907L-6 -2907L-8 -2914L-11 -2910L-21 -2910L-27 -2907L-28 -2909L-31 -2906L-36 -2910L-50 -2912L-57 -2907L-62 -2909L-65 -2918L-58 -2919L-64 -2924L-66 -2930L-64 -2936L-66 -2954L-67 -2953L-75 -2962L-78 -2972L-76 -2977L-80 -2984L-67 -2979L-52 -2982L-51 -2976L-54 -2972L-46 -2961Z"><title>Normandie</title></path>
+          <!-- Hauts-de-France -->
+          <path class="region" tabindex="0" role="button" data-nom="Hauts-de-France" data-rang="9" data-arrivees="2 282 830"
+            d="M167 -2964L167 -2962L160 -2964L150 -2959L155 -2949L150 -2949L148 -2942L152 -2941L143 -2930L131 -2941L130 -2946L114 -2944L95 -2951L72 -2951L71 -2956L74 -2956L71 -2965L74 -2970L71 -2970L72 -2981L70 -2982L74 -2986L69 -2995L57 -3004L62 -3012L70 -3011L64 -3017L64 -3021L68 -3021L64 -3024L67 -3032L65 -3052L74 -3057L105 -3065L109 -3049L112 -3049L116 -3043L120 -3042L130 -3047L135 -3042L136 -3032L149 -3030L153 -3018L155 -3021L166 -3021L174 -3016L170 -3008L175 -3005L171 -3001L176 -2994L175 -2985L166 -2977L167 -2964Z"><title>Hauts-de-France</title></path>
+          <!-- Grand Est -->
+          <path class="region" tabindex="0" role="button" data-nom="Grand Est" data-rang="6" data-arrivees="5 028 390"
+            d="M175 -2998L186 -2997L193 -3000L197 -3008L202 -3009L198 -2998L202 -2995L200 -2988L206 -2988L213 -2982L218 -2982L226 -2970L238 -2974L247 -2967L258 -2971L271 -2965L278 -2950L282 -2949L282 -2953L286 -2953L290 -2951L291 -2947L301 -2947L308 -2951L315 -2943L328 -2944L340 -2939L322 -2916L320 -2900L313 -2887L315 -2878L310 -2862L314 -2856L309 -2849L307 -2850L305 -2846L296 -2847L297 -2850L289 -2857L290 -2864L273 -2877L268 -2874L263 -2878L255 -2877L253 -2881L246 -2876L245 -2879L240 -2871L235 -2869L235 -2861L223 -2860L221 -2856L217 -2855L214 -2861L212 -2859L205 -2862L203 -2867L206 -2869L202 -2875L199 -2875L198 -2880L189 -2882L188 -2878L177 -2876L174 -2878L170 -2876L161 -2876L154 -2890L152 -2888L148 -2891L149 -2896L144 -2902L142 -2902L141 -2912L147 -2917L142 -2920L143 -2924L140 -2926L152 -2941L148 -2942L150 -2949L155 -2949L150 -2959L160 -2964L167 -2962L166 -2977L175 -2985L175 -2998Z"><title>Grand Est</title></path>
+          <!-- Pays de la Loire -->
+          <path class="region" tabindex="0" role="button" data-nom="Pays de la Loire" data-rang="12" data-arrivees="1 095 640"
+            d="M-102 -2847L-89 -2850L-86 -2859L-68 -2863L-60 -2870L-52 -2867L-48 -2878L-42 -2880L-46 -2896L-44 -2911L-36 -2910L-31 -2906L-28 -2909L-27 -2907L-21 -2910L-11 -2910L-8 -2914L-6 -2907L-2 -2907L-2 -2903L12 -2909L17 -2899L38 -2889L33 -2884L35 -2876L24 -2863L25 -2861L15 -2858L16 -2854L10 -2856L8 -2843L-2 -2826L-5 -2823L-8 -2826L-20 -2825L-25 -2820L-37 -2818L-29 -2809L-25 -2797L-26 -2785L-22 -2783L-27 -2779L-39 -2779L-40 -2782L-50 -2779L-50 -2776L-75 -2790L-77 -2796L-88 -2809L-89 -2813L-82 -2822L-92 -2828L-90 -2830L-90 -2837L-95 -2834L-104 -2837L-106 -2842L-102 -2847Z"><title>Pays de la Loire</title></path>
+          <!-- Bretagne -->
+          <path class="region" tabindex="0" role="button" data-nom="Bretagne" data-rang="7" data-arrivees="1 693 806"
+            d="M-151 -2920L-148 -2920L-146 -2930L-142 -2928L-128 -2932L-111 -2910L-102 -2919L-96 -2920L-96 -2917L-94 -2919L-90 -2915L-86 -2918L-80 -2912L-84 -2919L-78 -2922L-76 -2917L-65 -2918L-59 -2908L-50 -2912L-44 -2910L-46 -2896L-42 -2880L-48 -2878L-52 -2867L-60 -2870L-68 -2863L-86 -2859L-89 -2850L-102 -2847L-103 -2849L-101 -2850L-104 -2852L-118 -2850L-120 -2854L-114 -2852L-114 -2858L-129 -2854L-129 -2848L-133 -2858L-130 -2864L-133 -2859L-138 -2864L-143 -2862L-146 -2871L-146 -2866L-157 -2867L-164 -2874L-164 -2871L-172 -2873L-173 -2868L-180 -2868L-183 -2878L-195 -2884L-177 -2886L-178 -2892L-184 -2894L-188 -2890L-188 -2894L-190 -2896L-188 -2900L-187 -2897L-174 -2898L-184 -2900L-183 -2904L-197 -2900L-195 -2913L-164 -2924L-163 -2919L-159 -2918L-158 -2922L-151 -2920Z"><title>Bretagne</title></path>
+          <!-- Nouvelle-Aquitaine -->
+          <path class="region" tabindex="0" role="button" data-nom="Nouvelle-Aquitaine" data-rang="5" data-arrivees="4 056 847"
+            d="M58 -2781L63 -2786L71 -2783L74 -2787L94 -2785L96 -2780L102 -2777L108 -2758L99 -2750L104 -2742L102 -2736L104 -2723L97 -2724L90 -2705L86 -2703L88 -2699L73 -2695L67 -2702L58 -2700L60 -2692L54 -2688L54 -2684L41 -2673L44 -2663L37 -2662L36 -2659L39 -2656L36 -2648L33 -2649L28 -2642L24 -2644L3 -2639L2 -2634L-2 -2639L-10 -2634L-8 -2624L-12 -2617L-4 -2615L-3 -2606L0 -2605L1 -2601L-3 -2591L-12 -2580L-13 -2570L-24 -2567L-31 -2578L-39 -2577L-52 -2583L-53 -2587L-56 -2582L-60 -2583L-57 -2595L-62 -2598L-66 -2595L-74 -2602L-66 -2606L-60 -2617L-50 -2678L-42 -2679L-48 -2686L-52 -2678L-48 -2728L-44 -2734L-33 -2721L-28 -2705L-24 -2702L-33 -2728L-51 -2742L-44 -2761L-50 -2770L-47 -2779L-38 -2782L-39 -2779L-30 -2778L-22 -2783L-26 -2785L-25 -2797L-29 -2809L-37 -2818L-25 -2820L-20 -2825L-8 -2826L-5 -2823L1 -2830L12 -2823L13 -2816L25 -2818L23 -2820L29 -2818L38 -2802L38 -2796L48 -2790L49 -2783L56 -2784L58 -2781Z"><title>Nouvelle-Aquitaine</title></path>
+          <!-- Occitanie -->
+          <path class="region" tabindex="0" role="button" data-nom="Occitanie" data-rang="4" data-arrivees="4 158 251"
+            d="M74 -2554L64 -2559L60 -2556L56 -2563L48 -2563L46 -2566L29 -2572L28 -2561L15 -2563L12 -2560L7 -2564L-2 -2562L-13 -2571L-12 -2580L-3 -2591L1 -2601L0 -2605L-3 -2606L-4 -2615L-12 -2617L-8 -2624L-10 -2634L-2 -2639L2 -2634L3 -2639L24 -2644L28 -2642L33 -2649L36 -2648L39 -2656L36 -2659L37 -2662L44 -2663L41 -2673L54 -2684L54 -2688L60 -2692L58 -2700L64 -2703L73 -2695L85 -2699L91 -2677L95 -2680L103 -2679L113 -2696L114 -2691L118 -2692L123 -2679L130 -2694L131 -2692L139 -2698L144 -2689L151 -2692L160 -2685L168 -2664L167 -2659L170 -2660L176 -2656L179 -2660L183 -2657L186 -2660L194 -2653L194 -2646L200 -2639L192 -2632L191 -2621L185 -2622L184 -2615L175 -2608L169 -2613L164 -2612L145 -2596L138 -2596L131 -2590L126 -2578L125 -2561L126 -2552L131 -2546L122 -2549L110 -2544L110 -2540L105 -2540L93 -2546L84 -2541L80 -2547L72 -2550L74 -2554Z"><title>Occitanie</title></path>
+          <!-- Auvergne-Rhône-Alpes -->
+          <path class="region" tabindex="0" role="button" data-nom="Auvergne-Rhône-Alpes" data-rang="3" data-arrivees="6 583 587"
+            d="M197 -2771L204 -2791L215 -2790L226 -2776L233 -2780L236 -2776L242 -2776L252 -2784L255 -2782L253 -2775L247 -2773L246 -2768L259 -2773L260 -2775L258 -2777L260 -2782L264 -2780L269 -2784L278 -2784L284 -2777L281 -2768L285 -2767L284 -2763L287 -2763L291 -2757L289 -2752L282 -2750L281 -2744L289 -2738L289 -2730L297 -2724L295 -2715L285 -2708L272 -2707L268 -2703L257 -2706L256 -2701L261 -2700L262 -2691L253 -2692L246 -2688L239 -2679L233 -2679L231 -2673L234 -2670L226 -2670L227 -2666L224 -2666L224 -2662L234 -2656L234 -2649L230 -2651L225 -2647L222 -2652L213 -2654L214 -2659L199 -2654L197 -2660L192 -2660L192 -2656L186 -2660L182 -2657L181 -2661L176 -2656L170 -2660L167 -2659L168 -2664L159 -2686L150 -2693L144 -2689L139 -2698L131 -2692L128 -2693L123 -2679L118 -2692L114 -2691L113 -2696L103 -2679L90 -2678L90 -2689L85 -2699L88 -2699L86 -2703L90 -2705L97 -2724L104 -2723L102 -2736L104 -2742L99 -2750L108 -2758L106 -2770L102 -2777L96 -2780L94 -2787L98 -2791L108 -2793L106 -2800L112 -2805L125 -2808L132 -2801L142 -2803L143 -2799L150 -2805L154 -2792L165 -2788L165 -2779L161 -2773L177 -2769L182 -2778L191 -2776L192 -2778L197 -2771Z"><title>Auvergne-Rhône-Alpes</title></path>
+          <!-- Provence-Alpes-Côte d'Azur -->
+          <path class="region" tabindex="0" role="button" data-nom="Provence-Alpes-Côte d'Azur" data-rang="2" data-arrivees="6 397 173"
+            d="M287 -2679L283 -2672L286 -2666L284 -2662L289 -2654L304 -2647L317 -2650L319 -2644L310 -2633L309 -2625L296 -2619L294 -2614L288 -2613L285 -2606L278 -2604L272 -2597L277 -2596L273 -2590L264 -2589L263 -2585L256 -2587L254 -2582L244 -2587L241 -2583L234 -2591L221 -2593L220 -2601L208 -2600L204 -2606L200 -2600L189 -2602L186 -2607L175 -2608L184 -2615L185 -2622L191 -2621L192 -2632L200 -2639L194 -2646L192 -2660L198 -2658L199 -2654L214 -2659L213 -2654L222 -2652L225 -2647L230 -2651L234 -2649L234 -2656L224 -2662L224 -2666L227 -2666L226 -2670L234 -2670L231 -2673L233 -2679L239 -2679L246 -2688L253 -2692L262 -2691L261 -2700L256 -2701L259 -2708L266 -2703L273 -2707L276 -2701L278 -2701L279 -2694L289 -2690L292 -2681L287 -2679Z"><title>Provence-Alpes-Côte d'Azur</title></path>
+          <!-- Corse -->
+          <path class="region" tabindex="0" role="button" data-nom="Corse" data-rang="11" data-arrivees="1 145 456"
+            d="M388 -2512L388 -2500L384 -2496L387 -2496L381 -2482L367 -2490L362 -2496L368 -2501L359 -2505L364 -2513L363 -2516L356 -2514L361 -2524L354 -2529L354 -2534L359 -2537L353 -2541L364 -2556L372 -2558L377 -2564L385 -2562L386 -2580L391 -2579L390 -2560L394 -2554L395 -2537L394 -2526L388 -2512Z"><title>Corse</title></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Sites les plus visités -->
+    <section id="sites" class="section gris">
+      <div class="colonnes">
+        <div class="carte-sites">
+          <div class="histogramme">
+            <button class="colonne choisi" data-nom="Disneyland Paris" data-lieu="Chessy" data-visiteurs="15 000 000" aria-label="Disneyland Paris">
+              <svg viewBox="0 0 64 64"><path d="M4 64V34h4V24l5-10 5 10v10h6V20h3V12l5-12 5 12v8h3v14h6V24l5-10 5 10v10h4v30H39V52a7 7 0 0 0-14 0v12z"/></svg>
+              <span class="barre" style="--h:100"></span>
+            </button>
+            <button class="colonne" data-nom="Sacré-Cœur" data-lieu="Paris (Montmartre)" data-visiteurs="13 500 000" aria-label="Basilique du Sacré-Cœur">
+              <svg viewBox="0 0 64 64"><path d="M2 64V40h6c0-14 14-14 14 0h1c0-10 4-10 4-18 0-8 3-12 5-18 2 6 5 10 5 18 0 8 4 8 4 18h1c0-14 14-14 14 0h6v24H38V52a6 6 0 0 0-12 0v12z"/></svg>
+              <span class="barre" style="--h:90"></span>
+            </button>
+            <button class="colonne" data-nom="Musée du Louvre" data-lieu="Paris" data-visiteurs="8 900 000" aria-label="Musée du Louvre">
+              <svg viewBox="0 0 64 64"><path fill="none" stroke="currentColor" stroke-width="4" d="M3 62 32 22l29 40zM17 43l20 19M47 43 27 62"/></svg>
+              <span class="barre" style="--h:59"></span>
+            </button>
+            <button class="colonne" data-nom="Château de Versailles" data-lieu="Versailles" data-visiteurs="8 100 000" aria-label="Château de Versailles">
+              <svg viewBox="0 0 64 64"><path d="M2 64V30h8v-6h4v6h8l10-10 10 10h8v-6h4v6h8v34H38V50h-12v14zM8 38v8h6v-8zm12 0v8h6v-8zm18 0v8h6v-8zm12 0v8h6v-8z"/></svg>
+              <span class="barre" style="--h:54"></span>
+            </button>
+            <button class="colonne" data-nom="Tour Eiffel" data-lieu="Paris" data-visiteurs="6 300 000" aria-label="Tour Eiffel">
+              <svg viewBox="0 0 64 64"><path d="M30 0h4l2 24 4 18 12 22H42c-2-12-18-12-20 0H12l12-22 4-18zM28 36h8l-1-8h-6z"/></svg>
+              <span class="barre" style="--h:42"></span>
+            </button>
+          </div>
+          <div class="selecteur large">
+            <button class="rond" id="site-avant" aria-label="Site précédent">❮</button>
+            <span id="nom-site" aria-live="polite">Disneyland Paris</span>
+            <button class="rond" id="site-apres" aria-label="Site suivant">❯</button>
+          </div>
+        </div>
+        <div>
+          <h2>Sites<br>touristiques<br>les plus visités</h2>
+          <p>La France reçoit énormément de touristes chaque année mais quelles sont les destinations qui ont le plus de succès ? Voici un top 5 des lieux les plus visités en 2023 qui vous donnera sûrement une réponse.</p>
+          <div class="info-site">
+            <b>Localisation</b> : <span id="lieu">Chessy</span><br>
+            <b>Région</b> : Île-de-France<br>
+            <b>Visiteurs</b> : <span id="visiteurs">15 000 000</span>
+          </div>
+          <a class="bouton" href="https://fr.wikipedia.org/wiki/Tourisme_en_France" target="_blank" rel="noopener">Source des données ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-colonnes">
+      <div class="footer-marque">
+        <img src="images/logo.svg" alt="">
+        <p class="nom"><span>D</span>ata<span>R</span>iste</p>
+        <p>Le tourisme en France raconté en données.</p>
+      </div>
+      <ul>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+        <li><a href="#accueil">Retour en haut de page</a></li>
+      </ul>
+    </div>
+    <p class="copyright">© 2026 DataRiste</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
